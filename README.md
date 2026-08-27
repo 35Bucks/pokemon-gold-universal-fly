@@ -27,6 +27,13 @@ Then choose between:
 - `JOHTO`
 - `KANTO`
 
+The number shown next to each region indicates how many Fly destinations you have already unlocked in that region.
+
+For example:
+
+`JOHTO (12)` = 12 visited Fly destinations available in Johto  
+`KANTO (7)` = 7 visited Fly destinations available in Kanto
+
 The original Pokémon Gold map for that region will open.
 
 Only destinations that your save already recognizes as visited can be selected.
