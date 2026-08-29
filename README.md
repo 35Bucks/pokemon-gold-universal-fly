@@ -1,91 +1,86 @@
-# Gold Universal Fly — Pokémon Gold (Gen 2)
+# Gen2 Universal Fly
 
-A Pokémon Gold Gen 2 mod for Gen1Recomp that lets you use Fly to cross between the Johto and Kanto regions, as long as the destination has already been visited.
+A Gen1Recomp mod that lets you **Fly directly between Johto and Kanto**, removing the original region-to-region Fly restriction.
 
-It removes the original regional Fly restriction while keeping the normal progression rules intact.
+Compatible with:
+
+- Pokémon Gold
+- Pokémon Silver
+- Pokémon Crystal
 
 ## Features
 
-- Fly between Johto and Kanto
-- Requires at least one Pokémon in your party that knows **FLY**
-- Only previously visited destinations are available
-- Keeps the original Fly progression system
-- Separate Johto and Kanto region selection
-- Uses the original Pokémon Gold map interface
+- Fly directly between **Johto ↔ Kanto**
+- Supports **Gold, Silver & Crystal**
+- Only previously visited Fly destinations are available
+- Uses the original Gen 2 map interface
+- Shows the number of available Fly destinations next to each region
+- **HM ONLY mode** — Fly without teaching FLY to a Pokémon
+- Standard Fly requirements remain available
 - Immediate Fly after selecting a destination
-- Keyboard and controller navigation
-- No ROM included
+- Keyboard + controller support
 
 ## How It Works
 
-Open the in-game START menu and select:
+Open the START menu and select:
 
 `FLYING`
 
-Then choose between:
+Then choose:
 
 - `JOHTO`
 - `KANTO`
 
-The number shown next to each region indicates how many Fly destinations you have already unlocked in that region.
+The number next to each region shows how many Fly destinations you have already unlocked in that region.
 
 For example:
 
 `JOHTO (12)` = 12 visited Fly destinations available in Johto  
 `KANTO (7)` = 7 visited Fly destinations available in Kanto
 
-The original Pokémon Gold map for that region will open.
+Select a previously visited destination on the map and confirm to Fly there.
 
-Only destinations that your save already recognizes as visited can be selected.
+## HM ONLY Mode
 
-Choose the destination and confirm to Fly there immediately.
+Universal Fly includes an optional:
 
-## Controls
+`HM ONLY: OFF / ON`
 
-- **UP / DOWN** — Move between available destinations
-- **A / SPACE** — Confirm destination
-- **B / X** — Back / Cancel
+### OFF
 
-## Important
+Uses the normal Fly requirement.
 
-This mod does **not** unlock cities you have not visited.
+A Pokémon in your party must know **FLY**.
 
-It only removes the original limitation that prevents Fly from being used freely between Johto and Kanto.
+### ON
 
-For example:
+Only **HM02** is required.
 
-If you are currently in Kanto and have already visited Goldenrod City, you can use the mod to Fly directly back to Goldenrod.
+No Pokémon needs to know **FLY**, allowing you to use Fly without taking up one of your Pokémon's move slots.
+
+When the HM ONLY option is highlighted in the menu, a short description is displayed:
+
+`NO POKEMON NEEDS TO KNOW FLY.`
 
 ## Installation
 
-1. Download the latest release `.zip`.
-2. Open the Gen1Recomp launcher.
-3. Go to `MODS`.
-4. Select `Import mod .zip`.
-5. Select the downloaded ZIP.
-6. Enable **Gold Universal Fly**.
-7. Launch Pokémon Gold.
+1. Download the latest release ZIP.
+2. Open Gen1Recomp.
+3. Go to **MODS**.
+4. Import the ZIP.
+5. Enable **Gen2 Universal Fly**.
 
 Do not enable multiple versions of the mod at the same time.
 
 ## Compatibility
 
-Designed for:
+**Pokémon Gold / Silver / Crystal — Gen1Recomp**
 
-- Pokémon Gold
-- Gen1Recomp
-
-The mod uses the game's existing visited-location data and native Fly system.
+The mod is designed for the Gen 2 games supported by Gen1Recomp.
 
 ## Current Version
 
-### v1.1.3
-
-- Cross-region Fly between Johto and Kanto
-- Previously visited locations only
-- Original Pokémon Gold map interface
-- Immediate Fly after destination selection
-- START menu label changed to `FLYING`
+**v1.2.4**
 
 ## Disclaimer
 
