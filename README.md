@@ -84,13 +84,13 @@ The mod is designed for the Gen 2 games supported by Gen1Recomp.
 
 ## Disclaimer
 
-This project does not include or distribute Pokémon Gold ROMs or copyrighted game assets.
+This project does not include or distribute Pokémon ROMs or copyrighted game assets.
 
 You must provide your own legally obtained game data as required by Gen1Recomp.
 
 ## Credits
 
-Built for the Gen1Recomp Pokémon Gold environment.
+Built for the Gen1Recomp Pokémon environment.
 
 Gen1Recomp:  
 https://github.com/bryanthaboi/gen1recomp
